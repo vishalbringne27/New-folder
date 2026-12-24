@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: lbpod
+  labels:
+    app: httpd
+spec:
+  containers:
+    name: container httpd
+    image: httpd
+    ports:
+      containerPort: 80
